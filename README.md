@@ -1,6 +1,12 @@
 # Myntra-Sales-Analysis-Excel
 Excel Dashboard Analysis of Myntra Product Data using Pivot Tables, Charts, and Business Insights
 
+## Download Dashboard
+
+Due to GitHub file size limitations, the complete Excel dashboard can be downloaded here:
+
+[Download Excel Dashboard](https://drive.google.com/drive/folders/1HHeA9ivZo4vsjMUl1bqB2q69-ge7m0js?usp=sharing)
+
 # 🛍️ Myntra Sales Analysis Dashboard (Excel Project)
 
 ## 📌 Project Overview
